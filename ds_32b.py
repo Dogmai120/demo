@@ -15,3 +15,5 @@ response = openai.ChatCompletion.create(
 
 print(response.choices[0].message["content"])
 print('test_git')
+# 更新了一版本注释
+# 更新了一版本注释v2
